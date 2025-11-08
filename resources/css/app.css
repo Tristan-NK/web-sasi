@@ -1,0 +1,235 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------
+   🎨 Professional UI Overrides
+----------------------------- */
+
+:root {
+	--pro-font-size: 18px;
+	--pro-radius: 10px;
+	--pro-input-padding: 12px 14px;
+	--pro-border: #e6e9ee;
+	--pro-accent: #0f6fff;
+	--pro-muted: #6b7280;
+}
+
+html, body {
+	font-size: var(--pro-font-size);
+	line-height: 1.6;
+	color: #111827;
+	background-color: #f9fafb;
+}
+
+/* 🌈 General text wrapping for responsiveness */
+* {
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+}
+
+/* 🏷️ Labels */
+label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+	color: inherit;
+}
+
+/* 🧩 Inputs / Textareas / Selects */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+	width: 100%;
+	padding: var(--pro-input-padding);
+	border-radius: var(--pro-radius);
+	border: 1px solid var(--pro-border);
+	background: #ffffff;
+	box-shadow: 0 6px 18px rgba(10, 15, 30, 0.03);
+	font-size: 1rem;
+	color: #111827;
+	transition: box-shadow .18s ease, border-color .12s ease, transform .12s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+	outline: none;
+	border-color: var(--pro-accent);
+	box-shadow: 0 10px 30px rgba(15,111,255,0.08);
+}
+
+/* 🔸 Placeholder color */
+::placeholder { color: var(--pro-muted); }
+
+/* 🔘 Buttons */
+button, .btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: .5rem;
+	padding: 10px 16px;
+	border-radius: 10px;
+	border: none;
+	cursor: pointer;
+	font-weight: 600;
+	font-size: 1rem;
+	transition: all 0.2s ease-in-out;
+}
+
+.btn-primary, button[type="submit"] {
+	background: linear-gradient(180deg, var(--pro-accent), #0d56d6);
+	color: #fff;
+	box-shadow: 0 8px 24px rgba(15,111,255,0.14);
+}
+.btn-secondary {
+	background: #f3f4f6;
+	color: #111827;
+	border: 1px solid var(--pro-border);
+}
+.btn-primary:hover, .btn-secondary:hover {
+	transform: translateY(-2px);
+}
+
+/* 🧭 Cards / Panels / Form containers */
+.form-panel, .card, .panel {
+	background: #ffffff;
+	border-radius: calc(var(--pro-radius) + 2px);
+	padding: 20px;
+	box-shadow: 0 10px 30px rgba(2,6,23,0.06);
+	transition: all 0.25s ease;
+}
+
+/* 💡 Colored cards fix — text inside remains centered and readable */
+.card-colored {
+	color: white;
+	padding: 24px;
+	border-radius: 14px;
+	text-align: left;
+	box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+	min-height: 180px;
+	overflow: hidden;
+	word-wrap: break-word;
+}
+
+.card-colored h3, 
+.card-colored p, 
+.card-colored span {
+	color: #fff !important;
+	margin: 0.3rem 0;
+}
+
+.card-colored.blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+.card-colored.green { background: linear-gradient(135deg, #10b981, #059669); }
+.card-colored.purple { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
+.card-colored.orange { background: linear-gradient(135deg, #f97316, #ea580c); }
+
+/* 🧾 Tables */
+table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0 8px;
+	font-size: 0.98rem;
+}
+table thead th {
+	text-align: left;
+	font-weight: 700;
+	padding: 10px 12px;
+	color: #111827;
+}
+table tbody td {
+	background: #fff;
+	padding: 12px;
+	border: 1px solid rgba(15,23,42,0.04);
+	vertical-align: middle;
+}
+
+/* 🪶 Dashboard cards */
+.dashboard-card {
+	padding: 18px;
+	border-radius: 12px;
+	background: linear-gradient(180deg,#fff,#fbfdff);
+	box-shadow: 0 16px 40px rgba(2,6,23,0.06);
+}
+
+/* 🩵 Text muted */
+.muted { color: var(--pro-muted); }
+
+/* 📱 RESPONSIVE FIXES */
+@media (max-width: 1024px) {
+	.card, .dashboard-card, .form-panel {
+		padding: 16px;
+	}
+}
+
+@media (max-width: 768px) {
+	.card-colored {
+		text-align: center;
+		align-items: center;
+		padding: 18px;
+	}
+	.card-colored h3 {
+		font-size: 1.25rem;
+	}
+	.card-colored p {
+		font-size: 1rem;
+		max-width: 90%;
+		margin: 0 auto;
+	}
+	table {
+		font-size: 0.9rem;
+	}
+}
+
+@media (max-width: 640px) {
+	:root { --pro-font-size: 16px; }
+	input, textarea, select { padding: 10px; }
+	.card-colored {
+		min-height: 150px;
+		padding: 16px;
+	}
+}
+
+/* 🧭 Admin area polish */
+.bg-white.rounded-2xl.shadow-xl {
+	border: 1px solid rgba(15,23,42,0.04);
+	padding: 12px;
+}
+
+/* Tables inside cards */
+.bg-white.rounded-2xl.shadow-xl table thead th {
+	background: linear-gradient(180deg,#fbfdff,#f7f9ff);
+	color: #111827;
+}
+.bg-white.rounded-2xl table tbody tr:hover td {
+	background: #f8fafc;
+}
+
+/* Action buttons */
+td.space-x-2 > a.inline-flex, 
+td.space-x-2 > form > button {
+	padding: 10px 12px !important;
+	border-radius: 8px !important;
+	box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+	transition: transform .12s ease, box-shadow .12s ease;
+}
+td.space-x-2 > a.inline-flex:hover, 
+td.space-x-2 > form > button:hover {
+	transform: translateY(-3px);
+}
+
+/* File upload dashed area */
+.border-dashed {
+	background: linear-gradient(180deg,#ffffff,#fbfdff);
+	border-radius: 12px;
+	transition: border-color .14s ease, box-shadow .14s ease;
+}
+.border-dashed:hover {
+	border-color: #a5b4fc !important;
+	box-shadow: 0 12px 32px rgba(99,102,241,0.06);
+}

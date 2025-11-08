@@ -1,0 +1,705 @@
+     /* ========================= IMPORTATION POLICES ========================= */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@100;300;400;500&display=swap');
+
+/* ========================= GLOBAL STYLES ========================= */
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'Roboto',sans-serif;
+}
+
+
+
+/* ========================= SECTION HOME / SLIDER ========================= */
+.home {
+    margin-top: 0;
+    width: 100%;
+    height: calc(100vh - 200px);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    animation: changeBg 15s infinite;
+}
+
+@keyframes changeBg {
+    0%   { background-image: url("img/image1.jpg"); }
+    33%  { background-image: url("img/image2.jpg"); }
+    66%  { background-image: url("img/image3.jpg"); }
+    100% { background-image: url("img/image4.jpg"); }
+}
+
+/* ========================= SLIDER / PHRASE D'ACCROCHE & BOUTONS ========================= */
+.slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fefefe;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.6);
+    max-width: 850px;
+    padding: 0 20px;
+    letter-spacing: 1.5px;
+}
+
+/* -------- TITRE PRINCIPAL -------- */
+.overlay h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 4.2rem; /* augmenté encore */
+    margin-bottom: 20px;
+    line-height: 1.2;
+    color: #0047AB; /* BLEU ROI */
+}
+
+/* -------- SOUS-TEXTE -------- */
+.overlay p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 1.4rem;
+    margin-bottom: 35px;
+    color: #f2f6fa;
+}
+
+/* -------- BOUTONS -------- */
+.overlay .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.overlay .btn {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #00b4ff, #0090cc);
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.overlay .btn:hover {
+    background: linear-gradient(135deg, #0090cc, #007bb8);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+
+/* ========================= SECTION PRESENTATION ========================= */
+.presentation {
+    max-width: 700px;        
+    margin: 60px auto;         
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 12px;      
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+    text-align: center; 
+    letter-spacing: 1.5px;       
+}
+
+.presentation h1 {
+    font-size: 2rem;
+    color: blue;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.presentation p {
+    font-size: 1rem;
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* ========================= REMABOX ========================= */
+.remabox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    background-color: #eef6fc;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.remabox-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+.remabox-content h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.2rem;
+    color: blue;
+    margin-bottom: 20px;
+    letter-spacing: 1.5px;
+
+}
+
+.remabox-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.remabox-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.remabox-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ========================= LIEN CTA ========================= */
+
+.cta-link {
+    display: inline-block;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #3498db); /* Couleurs option 1 */
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease-in-out;
+}
+
+.cta-link:hover {
+    background: linear-gradient(135deg, #3498db);
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+
+/* ========================= SECTION SERVICES ========================= */
+.services {
+    margin: 50px 0;
+    padding: 0 10%;
+    color: blue;
+    font-family: 'Arial', sans-serif;
+}
+
+.services h1 {
+    font-size: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'anton', sans-serif;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.services p {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* ----- LISTE DES SERVICES ----- */
+.services-list {
+    display: flex;              
+    justify-content: center;    
+    gap: 20px;                  
+    flex-wrap: wrap;            
+}
+
+/* ----- BOX ----- */
+.box {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 0 9px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    
+}
+
+.box:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.box img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: blue;
+}
+
+.box .desc {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+/* ========================= FOOTER ========================= */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 10%;
+    font-family: var(--font-family);
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 40px;
+    text-align: center;
+}
+
+/* Chaque bloc vertical */
+.footer-section {
+    flex: 1 1 250px;
+    min-width: 220px;
+}
+
+/* Titres */
+.footer-section h3 {
+    font-size: 18px;
+    color: #00aaff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Liens */
+.footer-section a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 6px;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #00aaff;
+}
+
+/* Logos références */
+.footer-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-logos img {
+    height: 50px;
+    width: auto;
+    max-width: 100px;
+    object-fit: contain;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.footer-logos img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact rapide */
+.footer-section p {
+    margin: 5px 0;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.footer-section i {
+    color: #00aaff;
+    margin-right: 8px;
+}
+
+/* Bouton admin */
+.admin-login-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #00aaff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.admin-login-btn:hover {
+    background: #007acc;
+}
+
+/* Ligne et copyright */
+.footer-line {
+    width: 90%;
+    max-width: 800px;
+    height: 1px;
+    background-color: #333;
+    margin: 30px auto 15px;
+}
+
+.footer-copy {
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+}
+
+
+
+
+
+
+
+/* ========================= GLOBAL ========================= */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f7f9fc;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* ========================= SECTION PRÉSENTATION ========================= */
+.presentation {
+    max-width: 800px;
+    margin: 80px auto 40px auto;
+    padding: 40px 30px;
+    background: linear-gradient(135deg, #eef6fc, #d0e7fb);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.presentation h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5rem;
+    color: blue;
+    margin-bottom: 15px;
+}
+
+.presentation p {
+    font-size: 1.1rem;
+    color: #555;
+    font-style: italic;
+}
+
+/* ========================= HISTORIQUE ========================= */
+.historique {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px 25px;
+    background-color: #fff;
+    border-left: 5px solid blue;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    animation: slideUp 1s ease forwards;
+}
+
+.historique h2 {
+    font-family: 'Anton', sans-serif;
+    color: blue;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.historique p {
+    font-size: 1rem;
+    color: #444;
+    text-align: justify;
+}
+
+/* ========================= MISSION & VISION ========================= */
+.mission {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+.mission div {
+    flex: 1 1 400px;
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission div:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.mission h3 {
+    font-family: 'Anton', sans-serif;
+    color: blue;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.mission p {
+    font-size: 1rem;
+    color: #555;
+    text-align: justify;
+}
+
+/* ========================= CTA REVENIR ========================= */
+.back-link {
+    display: block;
+    text-align: center;
+    margin: 50px auto;
+}
+
+.back-link a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: white;
+    background-color: blue;
+    padding: 12px 25px;
+    border-radius: 50px;
+    transition: 0.3s ease;
+}
+
+.back-link a:hover {
+    background-color: #1e90ff;
+    transform: translateY(-3px);
+}
+
+/* ========================= ANIMATIONS ========================= */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.back-link a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1rem;
+    color: white;
+    background: linear-gradient(135deg, #3498db, #1e90ff);
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 500;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.back-link a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1rem;
+    color: white;
+    background: linear-gradient(135deg, #3498db, #1e90ff);
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 500;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.back-link a::after {
+    content: "➜";  /* Flèche dynamique */
+    margin-left: 10px;
+    transition: margin-left 0.3s ease;
+}
+
+.back-link a:hover {
+    background: linear-gradient(135deg, #1e90ff, #00bfff);
+    transform: translateY(-3px);
+}
+
+.back-link a:hover::after {
+    margin-left: 15px;
+}
+
+
+
+
+
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+    .prestations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .prestations-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Icône burger cachée par défaut */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Case à cocher invisible */
+#menu-toggle {
+  display: none;
+}
+
+/* ============ Mobile ============ */
+@media (max-width: 768px) {
+  .menu ul {
+    display: none; /* menu caché par défaut */
+    flex-direction: column;
+    background: blue;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+  }
+
+  /* Quand on coche la case (clic sur ☰) → menu visible */
+  #menu-toggle:checked + .menu-icon + ul {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block; /* afficher l’icône ☰ en mobile */
+  }
+}
+
+/* ========================= SECTION PRESTATIONS ========================= */
+.prestations-section {
+    padding: 100px 10%;
+    background: linear-gradient(135deg, #eef6fc, #d0e7fb);
+    font-family: 'Roboto', sans-serif;
+}
+
+.prestations-section .section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 40px;
+    margin-bottom: 80px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* ✅ Pour inverser les sections (texte à droite / images à gauche) */
+.prestations-section .section.reverse {
+    flex-direction: row-reverse;
+}
+
+/* ✅ Zone texte */
+.prestations-section .text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 40%;
+}
+
+.prestations-section .text h2 {
+    font-family: 'Anton', sans-serif;
+    color: blue;
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+}
+
+.prestations-section .text p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #333;
+}
+
+.prestations-section .text ul {
+    list-style: disc;
+    padding-left: 25px;
+    color: #333;
+}
+
+.prestations-section .text ul li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* ✅ Zone images (2 images côte à côte dans chaque section) */
+.prestations-section .images {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    justify-items: center;
+}
+
+.prestations-section .images img {
+    width: 100%;
+    height: 250px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ✅ Hauteur uniforme pour les sections */
+.prestations-section .section {
+    min-height: 450px;
+}
+
+/* ========================= RESPONSIVE ========================= */
+@media screen and (max-width: 1024px) {
+    .prestations-section .section,
+    .prestations-section .section.reverse {
+        flex-direction: column;
+    }
+
+    .prestations-section .images {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .prestations-section .images img {
+        width: 100%;
+        height: 250px;
+    }
+}
+

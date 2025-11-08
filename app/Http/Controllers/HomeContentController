@@ -1,0 +1,51 @@
+<?php
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\HomeContent;
+use Illuminate\Support\Facades\Storage;
+
+class HomeContentController extends Controller
+{
+    // Affiche l'accueil (public)
+    public function index()
+    {
+        $homeSections = HomeContent::all()->keyBy('section_name');
+        return view('home', compact('homeSections'));
+    }
+
+    // Formulaire admin
+    public function edit()
+    {
+        $homeSections = HomeContent::all()->keyBy('section_name');
+        return view('admin.home.edit', compact('homeSections'));
+    }
+
+    // Sauvegarde les modifications
+    public function update(Request $request)
+    {
+        $sections = $request->input('sections');
+
+        foreach ($sections as $name => $data) {
+            $homeContent = HomeContent::firstOrCreate(['section_name' => $name]);
+            $homeContent->title = $data['title'] ?? null;
+            $homeContent->content = $data['content'] ?? null;
+
+            if(isset($request->sections[$name]['image'])){
+                $image = $request->sections[$name]['image'];
+                if($image instanceof \Illuminate\Http\UploadedFile){
+                    if($homeContent->image){
+                        Storage::disk('public')->delete($homeContent->image);
+                    }
+                    $homeContent->image = $image->store('home', 'public');
+                }
+            }
+
+            $homeContent->link = $data['link'] ?? null;
+            $homeContent->active = isset($data['active']) ? 1 : 0;
+            $homeContent->save();
+        }
+
+        return redirect()->route('home.edit')->with('success', 'Contenu mis à jour avec succès !');
+    }
+}
